@@ -2,24 +2,20 @@
 
 사이토 고키의 『밑바닥부터 시작하는 딥러닝』 학습을 위한 저장소입니다.
 
-## 환경 설정
+## 실행 환경 (Anaconda + VS Code)
 
-Python 가상환경(`.venv`) 활성화:
+시스템의 Anaconda `base` 환경(Python 3.12.8)을 사용합니다.
 
-```bash
-source .venv/bin/activate
-```
+- **`.ipynb` (Jupyter Notebook)**: VS Code에서 노트북을 연 뒤 우측 상단 **커널 선택(Select Kernel)**에서 Anaconda `base` 환경을 선택하세요.
+- **`.py` 스크립트**: VS Code 우측 하단 Python 인터프리터를 `base`로 선택하거나, 터미널에서 `python`으로 실행하세요.
 
-필수 패키지 설치 (필요 시):
+`ch0X/` 폴더 안에서 `common/` 또는 `dataset/` 모듈을 불러올 때는 파일 상단에 아래 코드를 추가할 수 있습니다:
 
-```bash
-pip install -r requirements.txt
-```
+```python
+import os
+import sys
 
-가상환경 비활성화:
-
-```bash
-deactivate
+sys.path.append(os.pardir)
 ```
 
 ## 폴더 구조
