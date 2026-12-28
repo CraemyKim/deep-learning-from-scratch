@@ -7,7 +7,7 @@ def identity_function(x):
 
 
 def step_function(x):
-    return np.array(x > 0, dtype=np.int)
+    return np.array(x > 0, dtype=int)
 
 
 def sigmoid(x):
@@ -22,8 +22,11 @@ def relu(x):
     return np.maximum(0, x)
 
 
+ReLU = relu  # 기존 이름 호환용
+
+
 def relu_grad(x):
-    grad = np.zeros(x)
+    grad = np.zeros_like(x)
     grad[x>=0] = 1
     return grad
     
